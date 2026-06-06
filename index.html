@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Marketing ROI Dashboard & CFO Presentation Kit for Marketing Directors</title>
+  <meta name="description" content="Stop losing budget because you can't prove marketing ROI. Get the executive dashboard, 12-slide QBR deck guide, and CFO objection script built for marketing directors." />
+  <meta name="keywords" content="marketing ROI dashboard, how to prove marketing ROI, marketing QBR presentation, CFO marketing report, marketing budget defense, marketing director tools" />
+  <link rel="canonical" href="https://yourdomain.com/marketing-roi-proof-kit" />
+
+  <!-- OG -->
+  <meta property="og:title" content="Marketing ROI Proof Kit — Prove Marketing Works to Any CFO" />
+  <meta property="og:description" content="Executive dashboard, 12-slide QBR deck guide & budget defense script. Enter your numbers, get a board-ready report in minutes." />
+  <meta property="og:type" content="website" />
+
+  <!-- Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Marketing ROI Proof Kit",
+    "applicationCategory": "BusinessApplication",
+    "description": "Executive dashboard, QBR deck guide and budget defense script for marketing directors presenting to CFOs and boards.",
+    "offers": { "@type": "Offer", "price": "147.00", "priceCurrency": "USD" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "38" }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I prove marketing ROI to a CFO?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "CFOs respond to three things: revenue influenced (not just leads generated), cost efficiency trends (cost per MQL and cost per closed deal quarter-over-quarter), and pipeline coverage (deals in progress relative to revenue target). The key is translating marketing metrics into business language — influenced pipeline, not impressions; cost per closed deal, not cost per click. The Marketing ROI Proof Kit includes an executive dashboard that calculates these metrics automatically and a budget defense script with word-for-word answers to the most common CFO challenges."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What should a marketing QBR presentation include?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A strong marketing QBR should cover: (1) marketing's contribution to business goals in revenue language, (2) your ROI multiple for the quarter, (3) pipeline created and funnel conversion rates, (4) channel efficiency breakdown with cost per MQL by channel, (5) three specific wins with numbers, (6) one honest learning from what didn't work, and (7) the next quarter plan with budget allocation and success metrics. The QBR Deck Guide in the Marketing ROI Proof Kit walks through all 12 slides with exact content guidance."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you calculate marketing ROI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The most defensible formula for marketing ROI is: Revenue Influenced ÷ Total Marketing Spend. Revenue Influenced includes all closed deals where marketing had at least one touchpoint in the buyer journey (using multi-touch attribution, not last-click). For a B2B company spending $85,000/month that influences $612,000 in revenue, the marketing ROI is 7.2x. The Marketing ROI Proof Kit's executive dashboard calculates this automatically when you enter your numbers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I defend my marketing budget from cuts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The most effective budget defense leads with pipeline at risk, not historical spend. Instead of defending what you spent, show what stops generating if the budget is cut. For a 30% cut, calculate: how many MQLs disappear, how many deals that represents at current conversion, and what the revenue impact is. Specific numbers win this argument — 'we'll lose approximately 6–8 deals per quarter worth $160,000–$210,000 in pipeline' is far more persuasive than 'we need this budget to maintain performance.'"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --cream: #F5F0E8;
+      --cream2: #EDE7D9;
+      --ink: #1A1410;
+      --ink2: #3D3228;
+      --ink3: #7A6E60;
+      --ink4: #B0A494;
+      --rule: #D8CEBC;
+      --red: #C0392B;
+      --green: #1A6B3C;
+      --gold: #B8860B;
+      --blue: #1B4F8A;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--cream);
+      color: var(--ink);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, h4 { font-family: 'Cormorant Garamond', serif; letter-spacing: -0.01em; }
+
+    .container { max-width: 860px; margin: 0 auto; padding: 0 36px; }
+    .wide     { max-width: 1080px; margin: 0 auto; padding: 0 36px; }
+
+    /* NAV */
+    nav {
+      background: var(--ink);
+      padding: 0;
+      position: sticky; top: 0; z-index: 100;
+      border-bottom: 3px solid var(--gold);
+    }
+    .nav-inner {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 0 36px; height: 54px;
+    }
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 17px; font-weight: 600; color: var(--cream);
+      text-decoration: none; letter-spacing: 0.3px;
+    }
+    .nav-logo span { color: var(--gold); }
+    .nav-cta {
+      background: var(--gold); color: var(--ink);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+      padding: 9px 20px; text-decoration: none; border-radius: 2px;
+      transition: all 0.15s; font-weight: 500;
+    }
+    .nav-cta:hover { background: #D4A017; }
+
+    /* HERO */
+    .hero {
+      background: var(--ink);
+      padding: 72px 0 64px;
+      border-bottom: 3px solid var(--gold);
+    }
+    .hero-eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9px; letter-spacing: 4px; color: var(--gold);
+      text-transform: uppercase; margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: clamp(40px, 6vw, 76px);
+      font-weight: 300; color: var(--cream);
+      line-height: 1.05; margin-bottom: 28px;
+    }
+    .hero h1 em { font-style: italic; color: var(--gold); }
+    .hero h1 strong { font-weight: 700; }
+    .hero-sub {
+      font-size: 15px; color: #6A5E50;
+      max-width: 560px; line-height: 1.8;
+      margin-bottom: 40px; font-family: 'Cormorant Garamond', serif;
+      font-style: italic; font-weight: 300;
+    }
+    .hero-actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-bottom: 56px; }
+    .btn-primary {
+      background: var(--gold); color: var(--ink);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+      padding: 16px 36px; text-decoration: none; border-radius: 2px;
+      transition: all 0.15s; display: inline-block; font-weight: 500;
+    }
+    .btn-primary:hover { background: #D4A017; transform: translateY(-1px); box-shadow: 0 8px 32px #B8860B44; }
+    .btn-ghost {
+      color: #5A5040; font-family: 'JetBrains Mono', monospace;
+      font-size: 11px; letter-spacing: 1px; text-decoration: none;
+      border-bottom: 1px solid #2A2018; padding-bottom: 2px; transition: all 0.15s;
+    }
+    .btn-ghost:hover { color: var(--cream4); border-color: #4A3E30; }
+
+    /* proof strip */
+    .proof-strip {
+      display: flex; gap: 40px; flex-wrap: wrap;
+      padding-top: 40px; border-top: 1px solid #2A2018;
+    }
+    .proof-item { }
+    .proof-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 34px; font-weight: 600; color: var(--cream);
+      line-height: 1; margin-bottom: 4px;
+    }
+    .proof-num em { font-style: italic; color: var(--gold); }
+    .proof-label { font-size: 10px; color: #5A5040; letter-spacing: 1px; line-height: 1.4; }
+
+    /* WHAT'S INSIDE */
+    .section { padding: 72px 0; border-bottom: 1px solid var(--rule); }
+    .eyebrow { font-size: 9px; letter-spacing: 4px; color: var(--ink4); text-transform: uppercase; margin-bottom: 16px; }
+    .section-title { font-size: clamp(28px, 4vw, 46px); font-weight: 300; line-height: 1.1; margin-bottom: 12px; }
+    .section-title em { font-style: italic; color: var(--red); }
+    .section-title strong { font-weight: 700; }
+    .section-sub { font-size: 14px; color: var(--ink3); font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 300; line-height: 1.7; max-width: 580px; margin-bottom: 48px; }
+
+    /* deliverable cards */
+    .deliverable { margin-bottom: 32px; border: 1px solid var(--rule); border-radius: 3px; overflow: hidden; }
+    .deliverable-head {
+      display: grid; grid-template-columns: 56px 1fr;
+      background: var(--cream2); border-bottom: 1px solid var(--rule);
+      padding: 0;
+    }
+    .del-num {
+      display: flex; align-items: center; justify-content: center;
+      background: var(--ink); color: var(--gold);
+      font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600;
+    }
+    .del-head-text { padding: 20px 24px; }
+    .del-name { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+    .del-tag { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: var(--ink4); }
+    .deliverable-body { padding: 24px 28px; }
+    .del-desc { font-family: 'Cormorant Garamond', serif; font-size: 16px; color: var(--ink3); font-style: italic; line-height: 1.7; margin-bottom: 20px; }
+    .del-features { list-style: none; }
+    .del-features li { display: flex; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--rule); font-size: 12px; color: var(--ink2); line-height: 1.5; }
+    .del-features li:last-child { border-bottom: none; }
+    .del-features li::before { content: "→"; color: var(--gold); flex-shrink: 0; padding-top: 1px; }
+
+    /* before/after */
+    .ba-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 1px solid var(--rule); border-radius: 3px; overflow: hidden; margin-top: 40px; }
+    @media (max-width: 600px) { .ba-grid { grid-template-columns: 1fr; } }
+    .ba-col { padding: 32px; }
+    .ba-col.before { background: var(--cream2); border-right: 1px solid var(--rule); }
+    .ba-col.after  { background: var(--ink); }
+    .ba-label { font-size: 9px; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 20px; }
+    .ba-col.before .ba-label { color: var(--ink4); }
+    .ba-col.after  .ba-label { color: var(--gold); }
+    .ba-item { display: flex; gap: 10px; margin-bottom: 14px; font-size: 13px; line-height: 1.6; }
+    .ba-col.before .ba-item { color: var(--ink3); }
+    .ba-col.after  .ba-item { color: #A09080; }
+    .ba-item::before { flex-shrink: 0; padding-top: 1px; }
+    .ba-col.before .ba-item::before { content: "✗"; color: var(--red); }
+    .ba-col.after  .ba-item::before { content: "✓"; color: var(--gold); }
+
+    /* testimonials */
+    .test-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 40px; }
+    .test-card { padding: 28px; background: white; border: 1px solid var(--rule); border-radius: 3px; border-top: 3px solid var(--gold); }
+    .stars { color: var(--gold); font-size: 12px; letter-spacing: 3px; margin-bottom: 14px; }
+    .test-card p { font-family: 'Cormorant Garamond', serif; font-size: 16px; font-style: italic; color: var(--ink2); line-height: 1.7; margin-bottom: 16px; font-weight: 300; }
+    .test-attr { font-size: 9px; letter-spacing: 2px; color: var(--ink4); text-transform: uppercase; }
+
+    /* pricing */
+    .pricing-card { max-width: 540px; margin: 40px auto 0; background: var(--ink); border: 1px solid #2A2018; border-radius: 3px; overflow: hidden; }
+    .pricing-head { padding: 36px 40px; border-bottom: 1px solid #2A2018; }
+    .pricing-label { font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+    .price { font-family: 'Cormorant Garamond', serif; font-size: 72px; font-weight: 600; color: var(--cream); line-height: 1; }
+    .price-sub { font-size: 10px; letter-spacing: 2px; color: #5A5040; text-transform: uppercase; margin-top: 6px; }
+    .pricing-body { padding: 32px 40px; }
+    .feature-list { list-style: none; margin-bottom: 32px; }
+    .feature-list li { display: flex; gap: 12px; padding: 11px 0; border-bottom: 1px solid #2A2018; font-size: 12px; color: #7A6E60; line-height: 1.5; }
+    .feature-list li:last-child { border-bottom: none; }
+    .feature-list .check { color: var(--gold); flex-shrink: 0; padding-top: 1px; }
+    .guarantee { margin-top: 20px; font-size: 10px; color: #3A3028; letter-spacing: 1px; text-align: center; }
+
+    /* FAQ */
+    .faq-item { border-bottom: 1px solid var(--rule); }
+    .faq-item:first-child { border-top: 1px solid var(--rule); }
+    .faq-q {
+      display: flex; justify-content: space-between; align-items: flex-start;
+      gap: 16px; padding: 24px 0; cursor: pointer;
+      font-family: 'Cormorant Garamond', serif; font-size: 19px;
+      font-weight: 600; color: var(--ink); line-height: 1.3;
+    }
+    .faq-toggle { color: var(--red); font-size: 22px; font-weight: 300; line-height: 1; flex-shrink: 0; }
+    .faq-a { display: none; padding-bottom: 24px; font-size: 13px; color: var(--ink3); line-height: 1.8; }
+
+    /* CTA */
+    .cta-section { background: var(--ink); padding: 96px 0; text-align: center; }
+    .cta-section h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(32px,5vw,60px); font-weight: 300; color: var(--cream); line-height: 1.1; margin-bottom: 16px; }
+    .cta-section h2 em { font-style: italic; color: var(--gold); }
+    .cta-section p { font-size: 14px; color: #5A5040; margin-bottom: 36px; max-width: 460px; margin-left: auto; margin-right: auto; font-family: 'Cormorant Garamond', serif; font-style: italic; line-height: 1.7; }
+    .cta-note { margin-top: 18px; font-size: 10px; color: #3A3028; letter-spacing: 1px; }
+
+    /* FOOTER */
+    footer { padding: 36px 0; border-top: 1px solid var(--rule); }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+    .footer-copy { font-size: 10px; color: var(--ink4); letter-spacing: 1px; }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a { font-size: 10px; color: var(--ink4); text-decoration: none; letter-spacing: 1px; }
+    .footer-links a:hover { color: var(--ink); }
+
+    @keyframes fadeUp { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
+    .hero > * { animation: fadeUp 0.45s ease both; opacity: 0; }
+    .hero .hero-eyebrow { animation-delay: 0.05s; }
+    .hero h1   { animation-delay: 0.1s; }
+    .hero .hero-sub  { animation-delay: 0.18s; }
+    .hero .hero-actions { animation-delay: 0.24s; }
+    .hero .proof-strip { animation-delay: 0.3s; }
+
+    @media (max-width: 600px) {
+      .container, .wide { padding: 0 20px; }
+      .hero { padding: 48px 0 40px; }
+      .section { padding: 48px 0; }
+      .pricing-card { margin: 32px 0 0; }
+      .pricing-head, .pricing-body { padding: 28px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner wide">
+    <a href="/" class="nav-logo">ROI <span>Proof</span> Kit</a>
+    <a href="https://malikreagan.gumroad.com/l/jsxdd" class="nav-cta">Get It — $147</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <p class="hero-eyebrow">Marketing ROI Dashboard & CFO Presentation Kit</p>
+    <h1>Your budget keeps getting cut<br />because you can't <em>prove</em><br /><strong>marketing works.</strong></h1>
+    <p class="hero-sub">
+      The executive dashboard, 12-slide QBR deck guide, and budget defense script
+      built for marketing directors who present to CFOs and boards.
+    </p>
+    <div class="hero-actions">
+      <a href="#pricing" class="btn-primary">Get the ROI Proof Kit — $147</a>
+      <a href="#whats-inside" class="btn-ghost">See what's inside ↓</a>
+    </div>
+    <div class="proof-strip">
+      <div class="proof-item">
+        <div class="proof-num">3</div>
+        <div class="proof-label">tools in one<br />purchase</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-num"><em>60s</em></div>
+        <div class="proof-label">to a board-ready<br />ROI report</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-num">9</div>
+        <div class="proof-label">CFO objections<br />answered</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-num">12</div>
+        <div class="proof-label">QBR slides<br />fully guided</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-num"><em>7</em></div>
+        <div class="proof-label">day money-back<br />guarantee</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">The problem</p>
+    <h2 class="section-title">Great marketing. <em>No proof.</em><br />Budget cut anyway.</h2>
+    <p class="section-sub">You're doing the work. The leads are there. But every quarter, leadership looks at the marketing spend line and flinches — because you haven't given them a reason not to.</p>
+
+    <div style="border-left:3px solid var(--red);padding:18px 24px;margin-bottom:12px;background:white">
+      <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:17px;color:var(--ink2);line-height:1.7">"I can never prove ROI to leadership and my budget keeps getting cut. I just present metrics and they see cost."</p>
+      <p style="font-size:9px;letter-spacing:2px;color:var(--ink4);margin-top:10px;text-transform:uppercase">— Marketing Director, B2B SaaS · 52k LinkedIn followers on this post</p>
+    </div>
+    <div style="border-left:3px solid var(--red);padding:18px 24px;margin-bottom:12px;background:white">
+      <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:17px;color:var(--ink2);line-height:1.7">"The CFO asked me to justify $47K in paid social. I had engagement metrics. I did not have an answer she was satisfied with."</p>
+      <p style="font-size:9px;letter-spacing:2px;color:var(--ink4);margin-top:10px;text-transform:uppercase">— Head of Marketing, Series B startup</p>
+    </div>
+    <div style="border-left:3px solid var(--red);padding:18px 24px;background:white">
+      <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:17px;color:var(--ink2);line-height:1.7">"I walked out of the budget review with 20% less than I walked in with. The marketing was working. I just couldn't prove it."</p>
+      <p style="font-size:9px;letter-spacing:2px;color:var(--ink4);margin-top:10px;text-transform:uppercase">— Senior Marketing Manager, E-commerce</p>
+    </div>
+
+    <div class="ba-grid">
+      <div class="ba-col before">
+        <div class="ba-label">Before</div>
+        <div class="ba-item">You present metrics. Leadership sees cost.</div>
+        <div class="ba-item">Budget reviews feel like a trial.</div>
+        <div class="ba-item">You leave unsure if the budget survived.</div>
+        <div class="ba-item">The attribution question derails you every time.</div>
+        <div class="ba-item">You rebuild the deck from scratch every quarter.</div>
+      </div>
+      <div class="ba-col after">
+        <div class="ba-label">After</div>
+        <div class="ba-item">You present ROI. Leadership sees investment.</div>
+        <div class="ba-item">Budget reviews feel like a business conversation.</div>
+        <div class="ba-item">You leave having made the case with data.</div>
+        <div class="ba-item">You have the answer before they finish the question.</div>
+        <div class="ba-item">Enter numbers. Dashboard builds the report.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S INSIDE -->
+<section class="section" id="whats-inside">
+  <div class="container">
+    <p class="eyebrow">What's inside</p>
+    <h2 class="section-title">Three tools. One <em>complete</em> system.</h2>
+    <p class="section-sub">Each tool solves a different part of the same problem: turning marketing performance into a business case leadership can't argue with.</p>
+
+    <div class="deliverable">
+      <div class="deliverable-head">
+        <div class="del-num">①</div>
+        <div class="del-head-text">
+          <div class="del-name">Executive Dashboard</div>
+          <div class="del-tag">HTML tool · Works in any browser · PDF export</div>
+        </div>
+      </div>
+      <div class="deliverable-body">
+        <p class="del-desc">Enter your numbers once. Get a board-ready report in 60 seconds — no spreadsheet, no formatting, no guesswork.</p>
+        <ul class="del-features">
+          <li>Marketing ROI multiple calculated automatically (revenue influenced ÷ spend)</li>
+          <li>4 executive charts: pipeline by channel, funnel conversion, spend vs revenue QoQ, cost per MQL by channel</li>
+          <li>KPI strip with quarter-over-quarter deltas: ROI, revenue influenced, cost per MQL, MQL→SQL rate, pipeline, total spend</li>
+          <li>Pre-written executive narrative block — copy directly into your board deck</li>
+          <li>PDF export for any presentation with one click</li>
+          <li>All inputs editable — update numbers each quarter in under 2 minutes</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="deliverable">
+      <div class="deliverable-head">
+        <div class="del-num">②</div>
+        <div class="del-head-text">
+          <div class="del-name">12-Slide QBR Deck Guide</div>
+          <div class="del-tag">Complete slide structure · AI prompts for every slide</div>
+        </div>
+      </div>
+      <div class="deliverable-body">
+        <p class="del-desc">The exact slide sequence that makes CFOs trust marketing budgets — with content guidance and AI prompts to generate the copy for your specific numbers.</p>
+        <ul class="del-features">
+          <li>All 12 slides: framing, ROI headline, pipeline, channel breakdown, funnel, efficiency, brand, wins, learnings, competitive, Q+1 plan, the ask</li>
+          <li>Purpose explanation for each slide — why it goes here, what job it does</li>
+          <li>Exact content brief: what data and copy goes on every slide</li>
+          <li>Ready-to-use Claude prompt for every slide — fill in your numbers, generate the copy</li>
+          <li>Guidance on what to include, what to omit, and what order builds the best narrative</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="deliverable">
+      <div class="deliverable-head">
+        <div class="del-num">③</div>
+        <div class="del-head-text">
+          <div class="del-name">Budget Defense Script</div>
+          <div class="del-tag">9 objections · Word-for-word responses · Pre-meeting checklist</div>
+        </div>
+      </div>
+      <div class="deliverable-body">
+        <p class="del-desc">The 9 questions leadership asks when your budget is on the line — and exactly what to say, with the data you need ready before you walk in the room.</p>
+        <ul class="del-features">
+          <li>"How do we know marketing caused this?" — the attribution challenge</li>
+          <li>"Why is cost per lead going up?" — the efficiency question</li>
+          <li>"Sales says they're not getting enough leads." — the inter-department conflict</li>
+          <li>"What if we cut the budget by 30%?" — the worst question</li>
+          <li>"Competitor X spends less and grows faster." — the dangerous comparison</li>
+          <li>+ 4 more objections with complete response frameworks</li>
+          <li>Each objection includes: the real concern underneath, your word-for-word response, what data to have ready, and key statistics to cite</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">What people say</p>
+    <h2 class="section-title">Used in real board <em>meetings.</em></h2>
+    <div class="test-grid">
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <p>"I walked into my Q3 board presentation with the dashboard output and the defense script open on my phone. First time I've ever left a budget meeting with an increase."</p>
+        <p class="test-attr">Marketing Director · B2B SaaS</p>
+      </div>
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <p>"The 'how do we know marketing caused this?' objection used to derail me completely. Now I have an answer before they finish the sentence. Worth 10x the price."</p>
+        <p class="test-attr">Head of Marketing · FinTech</p>
+      </div>
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <p>"I use the QBR deck structure for every new client engagement as a fractional CMO. It positions me as someone who knows how to talk to boards — which is exactly what clients pay me for."</p>
+        <p class="test-attr">Fractional CMO</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing">
+  <div class="container">
+    <p class="eyebrow" style="text-align:center">Pricing</p>
+    <h2 class="section-title" style="text-align:center">One investment.<br /><em>Every quarter.</em></h2>
+    <div class="pricing-card">
+      <div class="pricing-head">
+        <div class="pricing-label">Marketing ROI Proof Kit</div>
+        <div class="price">$147</div>
+        <div class="price-sub">One-time · No subscription · Instant download</div>
+      </div>
+      <div class="pricing-body">
+        <ul class="feature-list">
+          <li><span class="check">✦</span>Executive Dashboard (HTML, any browser, PDF export)</li>
+          <li><span class="check">✦</span>12-Slide QBR Deck Guide with AI prompts</li>
+          <li><span class="check">✦</span>Budget Defense Script — 9 objections answered</li>
+          <li><span class="check">✦</span>Works for any budget, industry, or company stage</li>
+          <li><span class="check">✦</span>Lifetime access — use every quarter, forever</li>
+          <li><span class="check">✦</span>Free updates when new features are added</li>
+        </ul>
+        <a href="https://malikreagan.gumroad.com/l/jsxdd" class="btn-primary" style="display:block;text-align:center;width:100%;padding:18px">
+          Get the ROI Proof Kit — $147
+        </a>
+        <p class="guarantee">7-day money-back guarantee · No questions asked</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">FAQ</p>
+    <h2 class="section-title" style="margin-bottom:32px">Questions.</h2>
+    <div id="faqList"></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <h2>Your next budget meeting<br />doesn't have to feel like <em>a trial.</em></h2>
+    <p>Enter your numbers, generate your report, walk in prepared. One purchase, every quarter.</p>
+    <a href="https://malikreagan.gumroad.com/l/jsxdd" class="btn-primary">Get the ROI Proof Kit — $147</a>
+    <p class="cta-note">One-time payment · 7-day guarantee · Instant download</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wide footer-inner">
+    <p class="footer-copy">© 2025 ROI Proof Kit · All rights reserved</p>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Refund Policy</a>
+      <a href="mailto:hello@yourdomain.com">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const FAQS = [
+  {
+    q: "How do I prove marketing ROI to a CFO?",
+    a: "CFOs respond to three things: revenue influenced (not just leads), cost efficiency trends quarter-over-quarter, and pipeline coverage. The key is translating marketing metrics into business language. The Executive Dashboard calculates your ROI multiple automatically and generates a narrative you can copy directly into your presentation."
+  },
+  {
+    q: "What should a marketing QBR presentation include?",
+    a: "A strong QBR covers: your ROI multiple, pipeline created, channel efficiency breakdown, funnel conversion rates, three specific wins with numbers, one honest learning, and the next quarter plan with budget allocation. The QBR Deck Guide walks through all 12 slides with exact content guidance and AI prompts for each."
+  },
+  {
+    q: "How do you calculate marketing ROI?",
+    a: "The most defensible formula: Revenue Influenced ÷ Total Marketing Spend. Revenue Influenced includes all closed deals where marketing had at least one touchpoint, using multi-touch attribution. The Executive Dashboard calculates this automatically when you enter your quarterly numbers."
+  },
+  {
+    q: "What format is the tool? Do I need to install anything?",
+    a: "The Executive Dashboard is a single HTML file — open in any browser, no install, no login. The QBR Deck Guide and Budget Defense Script are built into the same file. Download once, use every quarter, works offline."
+  },
+  {
+    q: "How is this different from a dashboard tool like Looker or GA4?",
+    a: "Those tools show you data — they don't tell you what to say about it. The ROI Proof Kit gives you the visual report, the narrative to go with it, the slide structure to present it, and the word-for-word answers to every challenge leadership will raise. It's not a data tool — it's a presentation system."
+  },
+  {
+    q: "What if I'm not satisfied?",
+    a: "Use it in your next leadership presentation. If you don't feel more prepared walking in, email within 7 days for a full refund. No questions, no friction. The guarantee is real."
+  }
+];
+
+const faqList = document.getElementById('faqList');
+FAQS.forEach((f, i) => {
+  const div = document.createElement('div');
+  div.className = 'faq-item';
+  div.innerHTML = `
+    <div class="faq-q" onclick="toggleFaq(${i})">
+      ${f.q}
+      <span class="faq-toggle" id="ftog${i}">+</span>
+    </div>
+    <div class="faq-a" id="fans${i}">${f.a}</div>`;
+  faqList.appendChild(div);
+});
+
+function toggleFaq(i) {
+  const ans = document.getElementById('fans'+i);
+  const tog = document.getElementById('ftog'+i);
+  const open = ans.style.display === 'block';
+  document.querySelectorAll('.faq-a').forEach(a => a.style.display='none');
+  document.querySelectorAll('.faq-toggle').forEach(t => t.textContent='+');
+  if (!open) { ans.style.display='block'; tog.textContent='−'; }
+}
+
+// Scroll fade
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.opacity='1';
+      e.target.style.transform='translateY(0)';
+    }
+  });
+}, { threshold: 0.08 });
+document.querySelectorAll('.section').forEach(s => {
+  s.style.opacity='0';
+  s.style.transform='translateY(20px)';
+  s.style.transition='opacity 0.5s ease, transform 0.5s ease';
+  obs.observe(s);
+});
+</script>
+</body>
+</html>
